@@ -1,0 +1,61 @@
+/* This is the container for the whole page */
+.container {
+    max-width: 600px;  /* Set a maximum width for the entire container, to prevent it from becoming too wide on large screens */
+    margin: 2rem auto; /* Add vertical space above and below the container, and center it horizontally with auto */
+    padding: 1rem; /* Add padding inside the container for spacing */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Apply shadow around the container */
+}
+
+/* Styles for the Todo input form */
+#todoForm {
+    display: flex; /* Use flexbox to align form elements (input and button) horizontally */
+    gap: 1rem; /* Adds a gap between the input and the button */
+    margin-bottom: 1rem; /* Add spacing below the form */
+}
+
+/* Styles for the Todo input field */
+#todoInput {
+    flex: 1; /* The input field takes up the remaining available space */
+    padding: 0.5rem; /* Add padding inside the input field for better spacing */
+    border: 1px solid #ddd; /* Light gray border around the input field */
+    border-radius: 4px; /* Rounded corners for a softer look */
+}
+
+/* Styles for buttons */
+button {
+    padding: 0.5rem 1rem; /* Add padding inside the button (vertical 0.5rem, horizontal 1rem) */
+    background-color: #4CAF50; /* Green background color for the button */
+    color: white; /* White text on the button for contrast */
+    border: none; /* Remove default border styling */
+    border-radius: 4px; /* Rounded corners for a modern appearance */
+    cursor: pointer; /* Change the cursor to a pointer to indicate it's clickable */
+}
+
+/* Styles for the Todo list */
+#todoList {
+    list-style: none; /* Remove default list styling (bullets) */
+    padding: 0; /* Remove padding to make the list*/
+}
+
+/* Styles to the individual Todo items */
+.todo-item {
+    display: flex; /* Use flexbox to align the text and controls horizontally */
+    align-items: center; /* Vertically center align the content within each item */
+    gap: 0.5rem; /* Add space between each item in the flex container */
+    padding: 0.5rem; /* Add padding around the content inside each item */
+    border-bottom: 1px solid #eee; /* Add a light gray border below each Todo item to seperate */
+}
+
+/* Styles for completed Todo items */
+.completed {
+    text-decoration: line-through; /* Add a line-through effect to the text for the completed tasks */
+    color: #888; /* Change the text color to gray to visually indicate completion */
+}
+
+/* Stats section that displays todo count, completed count,  */
+.stats {
+    display: flex; /* Use flexbox to layout the stats horizontally */
+    justify-content: space-between; /* Space out the stats evenly (e.g., left and right aligned) */
+    margin-top: 1rem; /* Add margin at the top to separate the stats from the todo list */
+    color: #666; /* Set a light gray color for the stats text for a subtle appearance */
+}
